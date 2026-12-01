@@ -34,14 +34,8 @@ updates:
       - eslint-*
       - '@eslint/*'
       - typescript-eslint
-      - '@typescript-eslint/*'
       - prettier
-      - prettier-*
-      - oxlint
-      - oxlint-*
-      - oxfmt
       - globals
-      - knip
       update-types:
       - minor
       - patch
@@ -49,27 +43,10 @@ updates:
       applies-to: version-updates
       patterns:
       - vite
-      - vite-*
       - '@vitejs/*'
-      - esbuild
-      - esbuild-*
-      - rollup
-      - rollup-*
       - '@rollup/*'
-      - webpack
-      - webpack-*
-      - '@vercel/ncc'
-      - '@babel/*'
-      - lightningcss
       - postcss
       - postcss-*
-      - autoprefixer
-      - browserslist
-      - tsx
-      - ts-node
-      - nx
-      - '@nx/*'
-      - turbo
       update-types:
       - minor
       - patch
@@ -77,9 +54,6 @@ updates:
       applies-to: version-updates
       patterns:
       - typescript
-      - '@typescript/*'
-      - '@types/node'
-      - tslib
       update-types:
       - minor
       - patch
@@ -91,8 +65,6 @@ updates:
       - '@types/react'
       - '@types/react-dom'
       - react-router
-      - react-router-dom
-      - next
       update-types:
       - minor
       - patch
@@ -100,10 +72,6 @@ updates:
       applies-to: version-updates
       patterns:
       - '@tanstack/*'
-      - react-hook-form
-      - '@hookform/*'
-      - zod
-      - yup
       - axios
       update-types:
       - minor
@@ -115,50 +83,24 @@ updates:
       - eslint-*
       - '@eslint/*'
       - typescript-eslint
-      - '@typescript-eslint/*'
       - prettier
-      - prettier-*
-      - oxlint
-      - oxlint-*
-      - oxfmt
       - globals
-      - knip
       update-types:
       - major
     bundling-major:
       applies-to: version-updates
       patterns:
       - vite
-      - vite-*
       - '@vitejs/*'
-      - esbuild
-      - esbuild-*
-      - rollup
-      - rollup-*
       - '@rollup/*'
-      - webpack
-      - webpack-*
-      - '@vercel/ncc'
-      - '@babel/*'
-      - lightningcss
       - postcss
       - postcss-*
-      - autoprefixer
-      - browserslist
-      - tsx
-      - ts-node
-      - nx
-      - '@nx/*'
-      - turbo
       update-types:
       - major
     typescript-major:
       applies-to: version-updates
       patterns:
       - typescript
-      - '@typescript/*'
-      - '@types/node'
-      - tslib
       update-types:
       - major
     react-major:
@@ -169,18 +111,12 @@ updates:
       - '@types/react'
       - '@types/react-dom'
       - react-router
-      - react-router-dom
-      - next
       update-types:
       - major
     forms-and-data-major:
       applies-to: version-updates
       patterns:
       - '@tanstack/*'
-      - react-hook-form
-      - '@hookform/*'
-      - zod
-      - yup
       - axios
       update-types:
       - major
