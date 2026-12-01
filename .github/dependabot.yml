@@ -1,4 +1,14 @@
 version: 2
+registries:
+  python-codeartifact:
+    type: python-index
+    url: https://wayflyer-849891892665.d.codeartifact.eu-west-1.amazonaws.com/pypi/wayflyer/
+    username: aws
+    password: ${{secrets.DEPENDABOT_CODEARTIFACT_TOKEN}}
+  npm-codeartifact:
+    type: npm-registry
+    url: https://wayflyer-849891892665.d.codeartifact.eu-west-1.amazonaws.com/npm/wayflyer/
+    token: ${{secrets.DEPENDABOT_CODEARTIFACT_TOKEN}}
 updates:
 - package-ecosystem: devcontainers
   directory: /
@@ -8,11 +18,45 @@ updates:
   directory: /
   schedule:
     interval: weekly
+    day: monday
+    time: '06:00'
+    timezone: Europe/Dublin
+  registries:
+  - npm-codeartifact
   versioning-strategy: increase-if-necessary
-  allow:
-  - dependency-name: '*'
-    update-types:
-    - version-update:semver-major
   cooldown:
     default-days: 7
-  open-pull-requests-limit: 5
+  groups:
+    minor-and-patch:
+      applies-to: version-updates
+      patterns:
+      - '*'
+      exclude-patterns:
+      - '@wf-financing/sandbox-ui'
+      - eslint-plugin-react-refresh
+      update-types:
+      - minor
+      - patch
+  open-pull-requests-limit: 10
+- package-ecosystem: pip
+  directory: /
+  schedule:
+    interval: weekly
+    day: monday
+    time: '06:00'
+    timezone: Europe/Dublin
+  registries:
+  - python-codeartifact
+  insecure-external-code-execution: allow
+  versioning-strategy: increase-if-necessary
+  cooldown:
+    default-days: 7
+  groups:
+    minor-and-patch:
+      applies-to: version-updates
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+  open-pull-requests-limit: 10
