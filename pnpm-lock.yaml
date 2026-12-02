@@ -36,8 +36,8 @@ importers:
         specifier: ^5.90.2
         version: 5.90.12(@tanstack/react-query@5.81.5(react@19.2.0))(react@19.2.0)
       '@wf-financing/sandbox-ui':
-        specifier: 0.7.10
-        version: 0.7.10(@types/react@19.2.5)(dayjs@1.11.18)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
+        specifier: 0.7.13
+        version: 0.7.13(@types/react@19.2.5)(dayjs@1.11.18)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       '@wf-financing/ui-sdk':
         specifier: 3.4.3
         version: 3.4.3
@@ -465,8 +465,8 @@ packages:
       react: ^18.x || ^19.x
       react-dom: ^18.x || ^19.x
 
-  '@mantine/form@8.3.8':
-    resolution: {integrity: sha512-V9/6Vk56ox9m5/gllmOjU/EEfBqxbABkZufvxrB7dgA+BLvvdSi/iS+t3FvbkRol5YcxiSRe83cN4HZTi9L04Q==}
+  '@mantine/form@8.3.18':
+    resolution: {integrity: sha512-r5OGLJWTkmIruFjRZRZy9oA7maNYlyt50jB4Pmd2X5360WOmJLd4KH8MFhHZQC7vN+z8/rmBl3t3XGAR2I8xig==}
     peerDependencies:
       react: ^18.x || ^19.x
 
@@ -747,17 +747,17 @@ packages:
     peerDependencies:
       vite: ^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0
 
-  '@wf-financing/embedded-types@1.1.0':
-    resolution: {integrity: sha512-Y70SlSBaDuP7doFb5kJISWGeUCY6eLT5YGV/5Ar8jfADbqXVg2Qzno3Nf+Or8kVyOdGDCD/hhpf711EeNCnmBQ==}
-
   '@wf-financing/embedded-types@1.1.1':
     resolution: {integrity: sha512-ZCu9z/Gj0LmXaMVfL9JLxmzgDW7ig+5Q6SQq9slTwh2uD9C7bNL+rZjAX0wa5L1KmLDtgZxKM0oiV7gb7HvTEQ==}
+
+  '@wf-financing/embedded-types@1.2.0':
+    resolution: {integrity: sha512-nMB/LoRs/4gmF4pDvmf2W/OSWDSmwMOAhS3+lJC6Yf7mG2vKh3iyXIYrT5J5MlQIRKVB3YX2cW7BoyZWJVj76w==}
 
   '@wf-financing/logger@2.2.2':
     resolution: {integrity: sha512-Mvy5utnKmCZP0nlawalk5Rkv3he7jkdY+ihKhr7DVXHoVdWDH40en5dfo7PE3ndaVi7TrxIKMPlY/Uzy5BTctQ==}
 
-  '@wf-financing/sandbox-ui@0.7.10':
-    resolution: {integrity: sha512-+nPT/RgHDOJQvx2PYYfQ+NiDAQ4JjG1zFoDZWCBrmZS2rXlKrJwcSZXT+0iYIL6ekzv1YXKkhoX2yjI0MM4EHw==}
+  '@wf-financing/sandbox-ui@0.7.13':
+    resolution: {integrity: sha512-iZByteUWLwBC5jF5Pw+En5GwCoAsRmVP8pWUSXIl2Q2/2ugHVVWHMWONesEYPHOqyGQ+C2l/lpspa/KdgC5kFQ==}
 
   '@wf-financing/ui-sdk@3.4.3':
     resolution: {integrity: sha512-Lu7r19FWV3bRsBR9QEOZPHBlz0+hgKuazNCiLzoxGklwMpw0PN7Q2hOH0rLO3OgMLQqWHhJ3Bi+wcWl5RkXH2g==}
@@ -958,6 +958,7 @@ packages:
   eslint@9.39.1:
     resolution: {integrity: sha512-BhHmn2yNOFA9H9JmmIVKJmd288g9hrVRDkdoIgRCRuSySRUHH7r/DI6aAXW9T1WwUuY3DFgrcaqB+deURBLR5g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    deprecated: This version is no longer supported. Please see https://eslint.org/version-support for other options.
     hasBin: true
     peerDependencies:
       jiti: '*'
@@ -1924,7 +1925,7 @@ snapshots:
       react: 19.2.0
       react-dom: 19.2.0(react@19.2.0)
 
-  '@mantine/form@8.3.8(react@19.2.0)':
+  '@mantine/form@8.3.18(react@19.2.0)':
     dependencies:
       fast-deep-equal: 3.1.3
       klona: 2.0.6
@@ -2193,23 +2194,23 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@wf-financing/embedded-types@1.1.0': {}
-
   '@wf-financing/embedded-types@1.1.1': {}
+
+  '@wf-financing/embedded-types@1.2.0': {}
 
   '@wf-financing/logger@2.2.2':
     dependencies:
       '@wf-financing/embedded-types': 1.1.1
 
-  '@wf-financing/sandbox-ui@0.7.10(@types/react@19.2.5)(dayjs@1.11.18)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)':
+  '@wf-financing/sandbox-ui@0.7.13(@types/react@19.2.5)(dayjs@1.11.18)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)':
     dependencies:
       '@mantine/core': 8.3.8(@mantine/hooks@8.3.8(react@19.2.0))(@types/react@19.2.5)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       '@mantine/dates': 8.3.8(@mantine/core@8.3.8(@mantine/hooks@8.3.8(react@19.2.0))(@types/react@19.2.5)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(@mantine/hooks@8.3.8(react@19.2.0))(dayjs@1.11.18)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
-      '@mantine/form': 8.3.8(react@19.2.0)
+      '@mantine/form': 8.3.18(react@19.2.0)
       '@mantine/hooks': 8.3.8(react@19.2.0)
       '@mantine/modals': 8.3.8(@mantine/core@8.3.8(@mantine/hooks@8.3.8(react@19.2.0))(@types/react@19.2.5)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(@mantine/hooks@8.3.8(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       '@tanstack/react-query': 5.81.5(react@19.2.0)
-      '@wf-financing/embedded-types': 1.1.0
+      '@wf-financing/embedded-types': 1.2.0
     transitivePeerDependencies:
       - '@types/react'
       - dayjs
