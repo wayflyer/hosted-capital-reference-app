@@ -1,10 +1,5 @@
 version: 2
 registries:
-  python-codeartifact:
-    type: python-index
-    url: https://wayflyer-849891892665.d.codeartifact.eu-west-1.amazonaws.com/pypi/wayflyer/
-    username: aws
-    password: ${{secrets.DEPENDABOT_CODEARTIFACT_TOKEN}}
   npm-codeartifact:
     type: npm-registry
     url: https://wayflyer-849891892665.d.codeartifact.eu-west-1.amazonaws.com/npm/wayflyer/
